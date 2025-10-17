@@ -1,0 +1,115 @@
+/* src/styles/LoginPage.css */
+
+/* Page background */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Card container */
+.login-card {
+  background-color: #ffffff;
+  border-radius: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  border: 1px solid #D1FAE5;
+}
+
+/* Logo and heading */
+.login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.login-logo svg {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: #10B981;
+}
+
+.login-logo span {
+  margin-left: 0.75rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #065F46;
+}
+
+/* Page heading */
+.login-card h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #065F46;
+  margin-bottom: 2rem;
+}
+
+/* Form inputs */
+.login-card .form-input {
+  margin-bottom: 1.5rem;
+}
+
+.login-card .form-input input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #D1FAE5;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.login-card .form-input input:focus {
+  border-color: #10B981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+}
+
+/* Error messages */
+.login-card .error {
+  color: #DC2626;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  text-align: left;
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  background-color: #10B981;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-card button:hover {
+  background-color: #059669;
+}
+
+/* Footer link */
+.login-card .footer-text {
+  margin-top: 1.5rem;
+  color: #065F46;
+}
+
+.login-card .footer-text a {
+  color: #10B981;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.login-card .footer-text a:hover {
+  color: #059669;
+}
